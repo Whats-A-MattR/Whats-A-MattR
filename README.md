@@ -45,6 +45,8 @@ Senior Identity Engineer @ [IdentityXP](https://identityxp.com), Founding Direct
 
 ### Projects 🔨
 
+[UpTheLocals.com](https://upthelocals.com) - Up The Locals helps Australians find and contact verified local service businesses.
+
 [Solum](https://getsolum.app) - Private, offline compound tracker. Configure protocols, run cycles, setup reconstitution recipes, and keep your data on your device. 
 
 [Speedarr](https://github.com/Whats-A-MattR/speedarr) - FOSS Speed and public IP monitoring. Currently integrates with Gluetun to monitor VPN connectivity, more integrations otw.
