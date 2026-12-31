@@ -36,11 +36,11 @@ Senior Identity Engineer @ [IdentityXP](https://identityxp.com), Founding Direct
 
 ### Recent Activity ⚡️
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#2](https://github.com/Whats-A-MattR/Whats-A-MattR/pull/2) in [Whats-A-MattR/Whats-A-MattR](https://github.com/Whats-A-MattR/Whats-A-MattR)
-2. 🗣 Commented on [#9690](https://github.com/better-auth/better-auth/issues/9690#issuecomment-8181595515) in [better-auth/better-auth](https://github.com/better-auth/better-auth)
-3. 🎉 Merged PR [#15](https://github.com/Whats-A-MattR/brisbane-kerbside/pull/15) in [Whats-A-MattR/brisbane-kerbside](https://github.com/Whats-A-MattR/brisbane-kerbside)
-4. 💪 Opened PR [#15](https://github.com/Whats-A-MattR/brisbane-kerbside/pull/15) in [Whats-A-MattR/brisbane-kerbside](https://github.com/Whats-A-MattR/brisbane-kerbside)
-5. 🎉 Merged PR [#13](https://github.com/Whats-A-MattR/brisbane-kerbside/pull/13) in [Whats-A-MattR/brisbane-kerbside](https://github.com/Whats-A-MattR/brisbane-kerbside)
+1. 🎉 Merged PR [#2](https://github.com/Whats-A-MattR/Whats-A-MattR/pull/2) in [Whats-A-MattR/Whats-A-MattR](https://github.com/Whats-A-MattR/Whats-A-MattR)
+2. 💪 Opened PR [#2](https://github.com/Whats-A-MattR/Whats-A-MattR/pull/2) in [Whats-A-MattR/Whats-A-MattR](https://github.com/Whats-A-MattR/Whats-A-MattR)
+3. 🗣 Commented on [#9690](https://github.com/better-auth/better-auth/issues/9690#issuecomment-8181595515) in [better-auth/better-auth](https://github.com/better-auth/better-auth)
+4. 🎉 Merged PR [#15](https://github.com/Whats-A-MattR/brisbane-kerbside/pull/15) in [Whats-A-MattR/brisbane-kerbside](https://github.com/Whats-A-MattR/brisbane-kerbside)
+5. 💪 Opened PR [#15](https://github.com/Whats-A-MattR/brisbane-kerbside/pull/15) in [Whats-A-MattR/brisbane-kerbside](https://github.com/Whats-A-MattR/brisbane-kerbside)
 <!--END_SECTION:activity-->
 
 ### Projects 🔨
