@@ -26,11 +26,11 @@
 🗣️🖕🏼 ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
 
 
-Senior Identity Engineer @ [IdentityXP](https://identityxp.com), Founding Director @ [TENSABYTE](https://tensabyte.com.au) 
+Senior Identity Engineer @ [IdentityXP](https://identityxp.com), Founding Director @ [TENSABYTE](https://tensabyte.com) 
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/whats-a-mattr/)
 [![Bluesky](https://img.shields.io/badge/BlueSky-darkblue?style=for-the-badge&logoColor=white&logo=bluesky)](https://bsky.app/profile/whatsamattr.dev)
-[![X](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/MattasaurusRuss)
+[![X](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/DevMattR)
 
 
 
@@ -56,12 +56,13 @@ Future enhancements: speed responsive rate limiting for download clients. Pausin
 Open an issue to submit a feature request.
 
 
-[NO💩QR](https://nobsqr.com) - A webapp for creating QR Codes, operating on a fremium model, where paid members are able to create trackable codes, where interactions are tracked by encoding a proxied URL. 
-Deployed on Cloudflare, using Astro + React + AlpineJS on Cloudflare Pages, Workers, Queues, D1, and other CF featuers. 
+[besquare](https://besquareqr.com) - Tracked QR codes that show businesses where their scans come from, and let them change where a code points without reprinting it. Scans can lead to hosted forms, and the leads get saved as contacts for follow-up emails from your own domain.
 
-[VAC.watch](https://vac.watch) - Currently being rewritten. Required adding functionality to Better-Auth to implemnt Faceit and Steam authentication
+[VAC.watch](https://vac.watch) - Steam and CS2 ban archive tracking VAC bans, game bans, Faceit standing and persona name history, with Discord alerts when a ban lands. Required adding functionality to Better-Auth to implement Faceit and Steam authentication
 * [PR submitted to Better-Auth ](https://github.com/better-auth/better-auth/pull/3140)
 * [Gist demonstrating implementing Steam Auth in Better-Auth](https://gist.github.com/Whats-A-MattR/5bce5574e568e8d8e6be55cf692df3a1)
+
+[Scanner-safe magic links for Better Auth](https://gist.github.com/Whats-A-MattR/fe5c82c1a4f74b5ecfe6e2835a2ffb84) - Magic links that email link scanners like Microsoft Safe Links can't use up: opening the link shows a confirmation page that works without JS, and the one-time token is only spent when you hit Continue ([discussion on Better Auth](https://github.com/better-auth/better-auth/issues/9690#issuecomment-8181595515)).
     
 [SteamInviter ](https://steaminviter.scriptedadventures.net/) - An Electron Application that aims to restore ease to inviting lots of people to steam groups. Valve removed the bulk invite feature, so the best we can do now is automate the process in a way that still somewhat reflects a 'user' interaction. 
 This is achieved by randomly assigned timeouts between invites being sent. 
